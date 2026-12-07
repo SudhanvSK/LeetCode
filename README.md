@@ -806,6 +806,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/SudhanvSK/LeetCode/tree/master/0595-big-countries) |
 | [1757-recyclable-and-low-fat-products](https://github.com/SudhanvSK/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/SudhanvSK/LeetCode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+| [3475-dna-pattern-recognition](https://github.com/SudhanvSK/LeetCode/tree/master/3475-dna-pattern-recognition) |
 ## Enumeration
 |  |
 | ------- |
