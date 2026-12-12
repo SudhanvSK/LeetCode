@@ -812,6 +812,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0182-duplicate-emails](https://github.com/SudhanvSK/LeetCode/tree/master/0182-duplicate-emails) |
 | [0184-department-highest-salary](https://github.com/SudhanvSK/LeetCode/tree/master/0184-department-highest-salary) |
 | [0595-big-countries](https://github.com/SudhanvSK/LeetCode/tree/master/0595-big-countries) |
+| [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/SudhanvSK/LeetCode/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1393-capital-gainloss](https://github.com/SudhanvSK/LeetCode/tree/master/1393-capital-gainloss) |
 | [1757-recyclable-and-low-fat-products](https://github.com/SudhanvSK/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/SudhanvSK/LeetCode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
