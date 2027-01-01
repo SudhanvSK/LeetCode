@@ -1,8 +1,7 @@
 class Solution {
 public:
     int firstBadVersion(int n) {
-        // Submitted for 100DaysLeetCodeChallenge DAY 62
-        int i=0, j=n;
+        int i=1, j=n;
         while(i<=j)
         {
             int mid = i+(j-i)/2;
